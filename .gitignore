@@ -1,0 +1,34 @@
+# GHDL
+work/
+*.cf
+*.o
+testbench
+
+# Xilinx ISE / ISim generated files
+isim/
+_ngo/
+_xmsgs/
+xst/
+iseconfig/
+xlnx_auto_*
+fuse*
+*.ngc
+*.ngr
+*.ngd
+*.ngm
+*.ncd
+*.pcf
+*.par
+*.map
+*.mrp
+*.bld
+*.syr
+*.xrpt
+*.lso
+*.stx
+*.prj
+*.cmd_log
+*.wdb
+*.exe
+*_envsettings.html
+*_summary.html
